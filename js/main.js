@@ -38,10 +38,10 @@ document.getElementById('btn-click-noakhali').addEventListener('click', function
 
      // Create new history card for this donation for noakhali
     const historyCard = document.createElement('div');
-    historyCard.classList.add('p-8', 'rounded-lg', 'border', 'border-gray-200', 'space-y-4', 'mb-4', 'bg-white');
+    historyCard.classList.add('p-5', 'md:p-8', 'rounded-lg', 'border', 'border-gray-200', 'space-y-4', 'mb-2', 'md:mb-4', 'bg-white');
 
     const donationText = document.createElement('p');
-    donationText.classList.add('text-xl', 'font-bold');
+    donationText.classList.add('text-lg','md:text-2xl', 'font-bold');
     donationText.innerText = `${addMoneyNoakhali} Taka is Donated for Flood at Noakhali, Bangladesh`;
 
     const donationDate = document.createElement('p');
@@ -97,10 +97,10 @@ document.getElementById('btn-click-feni').addEventListener('click', function(eve
 
     // Create new history card for this donation for feni
     const historyCard = document.createElement('div');
-    historyCard.classList.add('p-8', 'rounded-lg', 'border', 'border-gray-200', 'space-y-4', 'mb-4', 'bg-white');
+    historyCard.classList.add('p-5', 'md:p-8', 'rounded-lg', 'border', 'border-gray-200', 'space-y-4','mb-2', 'md:mb-4', 'bg-white');
 
     const donationText = document.createElement('p');
-    donationText.classList.add('text-xl', 'font-bold');
+    donationText.classList.add('text-lg','md:text-xl', 'font-bold');
     donationText.innerText = `${addMoneyFeni} Taka is Donated for Flood Relief in Feni, Bangladesh`;
 
     const donationDate = document.createElement('p');
@@ -158,10 +158,10 @@ document.getElementById('btn-click-quota').addEventListener('click', function(ev
 
     // Create new history card for this donation for quota
     const historyCard = document.createElement('div');
-    historyCard.classList.add('p-8', 'rounded-lg', 'border', 'border-gray-200', 'space-y-4', 'mb-4', 'bg-white');
+    historyCard.classList.add('p-5', 'md:p-8', 'rounded-lg', 'border', 'border-gray-200', 'space-y-4', 'mb-2', 'md:mb-4', 'bg-white');
 
     const donationText = document.createElement('p');
-    donationText.classList.add('text-xl', 'font-bold');
+    donationText.classList.add('text-lg','md:text-xl', 'font-bold');
     donationText.innerText = `${addMoneyQuota} Taka is Donated for Aid for Injured in the Quota Movement, Bangladesh`;
 
     const donationDate = document.createElement('p');
