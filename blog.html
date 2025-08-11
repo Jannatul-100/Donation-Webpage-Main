@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="flex flex-col min-h-screen">
+    <header class="sticky top-0 z-50 backdrop-blur-sm ">
+        <!-- navbar start  -->
+        <div class="bg-[#F9F7F3]">
+            <div class="px-6 md:px-16 lg:px-40 py-8">
+                
+                <nav class="flex justify-between mx-auto">
+                    <div>
+                        <button id="home-btn" class="btn border-none bg-[#cbff86] px-4 md:px-8 text-sm md:text-lg font-bold">Home</button>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <img src="assets/logo.png" alt="" class="w-7 h-7 md:w-12 md:h-12">
+                        <p class=" text-sm md:text-xl font-bold">Donate Bangladesh</p>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <img src="assets/coin.png" alt="" class="w-5 h-5 md:w-8 md:h-8">
+                        <p id="current-balance" class="text-sm md:text-xl font-bold">5500</p>
+                        <p class="text-sm md:text-xl font-bold">BDT</p>
+                    </div>
+                </nav>
+                
+            </div>
+        </div>
+        <!-- navbar end  -->
+
+    </header>
+
+    <!-- important FAQ start here -->
+    <main class="mt-8 md:mt-12 px-6 md:px-16 lg:px-40 flex-grow">
+        <h1 class="text-3xl md:text-5xl font-bold mb-8 md:mb-10">Important FAQ</h1>
+        <div>
+            <div class="collapse collapse-arrow bg-base-100 border border-base-300">
+                <input type="radio" name="my-accordion-2" checked="checked" />
+                <div class="collapse-title font-semibold">What is the Document Object (DOM)?</div>
+                <div class="collapse-content text-sm"> The Document Object Model (DOM) is a programming interface for web documents. 
+                    It represents the page so that programs (like JavaScript) can access and manipulate the structure, style, and content of a webpage dynamically.
+                </div>
+            </div>
+
+            <div class="collapse collapse-arrow bg-base-100 border border-base-300">
+                <input type="radio" name="my-accordion-2" />
+                <div class="collapse-title font-semibold">How do you select an element from the DOM?</div>
+                <div class="collapse-content text-sm">You can select elements from the DOM using JavaScript methods are: <br>
+                    1. document.getElementById('id') — selects one element by its ID. <br>
+
+                    2. document.getElementsByClassName('class') — selects all elements with that class (HTMLCollection). <br>
+
+                    3. document.getElementsByTagName('tag') — selects all elements with that tag name (HTMLCollection). <br>
+
+                    4. document.querySelector('selector') — selects the first element matching the CSS selector. <br>
+
+                    5. document.querySelectorAll('selector') — selects all elements matching the CSS selector (NodeList).
+                </div>
+            </div>
+
+            <div class="collapse collapse-arrow bg-base-100 border border-base-300">
+                <input type="radio" name="my-accordion-2" />
+                <div class="collapse-title font-semibold">What is event delegation in the context of the DOM and why is it useful?</div>
+                <div class="collapse-content text-sm">Event delegation is a technique in the DOM where a single event listener is added to a parent element to handle events triggered by its child elements, leveraging event bubbling. This approach is useful because it reduces the number of event listeners needed, improving performance and memory usage, and it also allows handling events for dynamically added elements without attaching new listeners. Overall, event delegation simplifies code management by centralizing event handling in one place.
+
+                </div>
+            </div>
+
+            <div class="collapse collapse-arrow bg-base-100 border border-base-300">
+                <input type="radio" name="my-accordion-2" />
+                <div class="collapse-title font-semibold">How do you multiple an elements attributes and style using the DOM?</div>
+                <div class="collapse-content text-sm">To modify multiple attributes and styles of a DOM element, you can use JavaScripts `setAttribute` method or directly set properties on the element for attributes, and use the `.style` property to change CSS styles. For example, to change attributes, you can call `element.setAttribute('attributeName', 'value')` multiple times or assign properties like `element.id = 'newId'`. For styles, you can set multiple CSS properties by assigning values to `element.style.propertyName`, such as `element.style.color = 'red'` and `element.style.backgroundColor = 'blue'`. This lets you dynamically update both attributes and styles of elements via the DOM.
+                    To modify multiple attributes and styles of a DOM element, you can use JavaScripts `setAttribute` method or directly set properties on the element for attributes, and use the `.style` property to change CSS styles. For example, to change attributes, you can call `element.setAttribute('attributeName', 'value')` multiple times or assign properties like `element.id = 'newId'`. For styles, you can set multiple CSS properties by assigning values to `element.style.propertyName`, such as `element.style.color = 'red'` and `element.style.backgroundColor = 'blue'`. This lets you dynamically update both attributes and styles of elements via the DOM.
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- important FAQ end here -->
+
+    <!-- footer section start here -->
+    <footer class="bg-[#F9F7F3] mt-8 py-10 md:mt-12 md:py-14">
+
+    </footer>
+     <!-- footer section start here -->
+    
+    <!-- script js connection-->
+    <script src="js/utilities.js"></script>
+    <script src="js/main.js"></script>
+
+    <!-- script for home btn connection-->
+    <script>
+        document.getElementById('home-btn').addEventListener('click', function(){
+            // alert('Home button clicked!');
+            window.location.href = '/index.html';
+        });
+    </script>
+
+ 
+</body>
+</html>

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="flex flex-col min-h-screen">
+    <header class="sticky top-0 z-50 backdrop-blur-sm pb-2 lg:pb-4">
+        <!-- navbar start  -->
+        <div class="bg-[#F9F7F3]">
+            <div class="px-6 md:px-16 lg:px-40 py-8">
+                
+                <nav class="flex justify-between mx-auto">
+                    <div>
+                        <button id="btn-blog" class="btn border-none bg-[#cbff86] px-4 md:px-8 text-sm md:text-lg font-bold">Blog</button>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <img src="assets/logo.png" alt="" class="w-7 h-7 md:w-12 md:h-12">
+                        <p class=" text-sm md:text-xl font-bold">Donate Bangladesh</p>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <img src="assets/coin.png" alt="" class="w-5 h-5 md:w-8 md:h-8">
+                        <p id="current-balance" class="text-sm md:text-xl font-bold">5500</p>
+                        <p class="text-sm md:text-xl font-bold">BDT</p>
+                    </div>
+                </nav>
+                
+            </div>
+        </div>
+        <!-- navbar end  -->
+
+         <!-- Button Section Start -->
+        <div class="mt-10 md:mt-16">
+            <div class="flex justify-center gap-4">
+                <button id="show-donation" class="btn btn-lg text-sm md:text-lg font-bold bg-[#cbff86] ">Donation</button>
+                <button id="show-history" class=" btn btn-lg text-sm md:text-lg font-bold ">History</button>
+            </div>
+        </div>
+        <!-- Button Section End -->
+        <!-- <div class="divider"></div> -->
+
+    </header>
+
+    <!-- main section start here -->
+    <main id="main-cards" class="flex-grow">
+        <div class="px-6 md:px-16 lg:px-40 py-8">
+            <div class="space-y-5 md:space-y-8">
+                <!-- Donate for Flood at Noakhali card start -->
+                <div class="card lg:card-side bg-base-100  border border-gray-200 p-2 md:p-4 flex flex-col lg:flex-row justify-between ">
+                    <figure class="w-full lg:w-1/2 p-4 lg:p-6 mx-auto">
+                        <img class="w-full h-full rounded-lg" src="assets/noakhali.png" alt="" />
+                    </figure>
+                    <div class="card-body w-full lg:w-1/2">
+                        <button class="flex items-center space-x-2 p-2 md:p-3 rounded-lg mb-2 
+                                       bg-[#1111110D] font-semibold w-fit">
+                            <img src="assets/coin.png" alt="Coin Icon" class="w-5 h-5 md:w-6 md:h-6">
+                            <span id="noakhali-donate-money" class="text-md md:text-xl">0</span>
+                            <p class="text-md md:text-xl">BDT</p>
+                        </button>
+
+
+                        <h2 class="font-bold text-lg md:text-2xl mb-2 md:mb-3">Donate for Flood at Noakhali, Bangladesh</h2>
+                        <p class="text-sm md:text-md mb-2 text-gray-500"> The recent floods in Noakhali have caused significant damage to 
+                             homes  infrastructure. Your donation will help provide essential 
+                              supplies and  to those affected by this disaster. Every contribution, 
+                               big or small, makes  difference. Please join us in supporting the relief 
+                                efforts and making a positive impact on the lives of those in need.</p>
+
+                        <input id="noakhali-input-amount" class="w-full border border-gray-200 rounded-lg px-4 py-3 md:px-6 md:py-4" type="text" required placeholder="Write Donation Amount">        
+                        <div class="card-actions mt-2">
+                            <button id="btn-click-noakhali" class="btn rounded-lg border-none w-full py-6 md:py-8 font-bold bg-[#cbff86] text-black text-md md:text-xl">Donate Now</button>
+
+                            <!-- modal start here -->
+                            <dialog id="my_modal_4" class="modal">
+                                <div class="modal-box">
+                                    <h3 class="text-4xl font-bold text-center">Congrates!</h3>
+                                    <div class="">
+                                        <img class="mx-auto mt-2" src="assets/coin.png" alt="">
+                                        <p class="py-4 text-center">You Have Donated for Humankind </p>
+                                        <h4 class="text-xl font-bold text-center">Successfully</h4>
+                                    </div>
+                                    <div class="modal-action mx-auto flex justify-center">
+                                        <form method="dialog">
+                                            <!-- if there is a button, it will close the modal -->
+                                            <button class="btn border-none bg-gray-200">Close Confirmation</button>
+                                        </form>
+                                    </div>
+                                </div>
+                            </dialog>
+                            <!-- modal end here -->
+                        </div>
+                    </div>
+                </div>
+                <!-- Donate for Flood at Noakhali card end -->
+
+                <!-- Donate for Flood at FENI card start -->
+                <div class="card lg:card-side bg-base-100 border border-gray-200 p-2 md:p-4 flex flex-col lg:flex-row justify-between">
+                    <figure class="w-full lg:w-1/2 p-4 lg:p-6 mx-auto">
+                        <img class="w-full h-full rounded-lg" src="assets/feni.png" alt="" />
+                    </figure>
+                    <div class="card-body w-full lg:w-1/2">
+                        <button class="flex items-center space-x-2 p-2 md:p-3 rounded-lg mb-2 
+                                       bg-[#1111110D] font-semibold w-fit">
+                            <img src="assets/coin.png" alt="Coin Icon" class="w-5 h-5 md:w-6 md:h-6">
+                            <span id="feni-donate-money" class="text-md md:text-xl">600</span>
+                            <p class="text-md md:text-xl">BDT</p>
+                        </button>
+
+
+                        <h2 class="font-bold text-lg md:text-2xl mb-2 md:mb-3">Donate for Flood Relief in Feni,Bangladesh</h2>
+                        <p class="text-sm md:text-md mb-2 text-gray-500"> The recent floods in Feni have devastated local communities, leading to severe disruption and loss. Your generous donation will help provide immediate aid, including food, clean water, and medical supplies, to those affected by this calamity. Together, we can offer crucial support and help rebuild lives in the aftermath of this disaster. Every contribution counts towards making a real difference. Please consider donating today to assist those in urgent need.</p>
+
+                        <input id="feni-input-amount" class="w-full border border-gray-200 rounded-lg px-4 py-3 md:px-6 md:py-4" type="text" required placeholder="Write Donation Amount">        
+                        <div class="card-actions mt-2">
+                            <button id="btn-click-feni" class="btn rounded-lg border-none w-full py-6 md:py-8 font-bold bg-[#cbff86] text-black text-md md:text-xl">Donate Now</button>
+                            <!-- modal start here -->
+                            <dialog id="my_modal_4" class="modal">
+                                <div class="modal-box">
+                                    <h3 class="text-4xl font-bold text-center">Congrates!</h3>
+                                    <div class="">
+                                        <img class="mx-auto mt-2" src="assets/coin.png" alt="">
+                                        <p class="py-4 text-center">You Have Donated for Humankind </p>
+                                        <h4 class="text-xl font-bold text-center">Successfully</h4>
+                                    </div>
+                                    <div class="modal-action mx-auto flex justify-center">
+                                        <form method="dialog">
+                                            <!-- if there is a button, it will close the modal -->
+                                            <button class="btn border-none bg-gray-200">Close Confirmation</button>
+                                        </form>
+                                    </div>
+                                </div>
+                            </dialog>
+                            <!-- modal end here -->
+                            </div>
+                    </div>
+                </div>
+                <!-- Donate for Flood at FENI card end -->
+
+                <!-- Aid for Injured in the Quota Movement card start -->
+                <div class="card lg:card-side bg-base-100  border border-gray-200 p-2 md:p-4 flex flex-col lg:flex-row justify-between">
+                    <figure class="w-full lg:w-1/2 p-4 lg:p-6 mx-auto">
+                        <img class="w-full h-full rounded-lg" src="assets/quota-protest.png" alt="" />
+                    </figure>
+                    <div class="card-body w-full lg:w-1/2 mt-2 lg:mt-0">
+                        <button class="flex items-center space-x-2 p-2 md:p-3 rounded-lg mb-2 
+                                       bg-[#1111110D] font-semibold w-fit">
+                            <img src="assets/coin.png" alt="Coin Icon" class="w-5 h-5 md:w-6 md:h-6">
+                            <span id="quota-donate-money" class="text-md md:text-xl">2400</span>
+                            <p class="text-md md:text-xl">BDT</p>
+                        </button>
+
+
+                        <h2 class="font-bold text-lg md:text-2xl mb-2 md:mb-3">Aid for Injured in the Quota Movement</h2>
+                        <p class="text-sm md:text-md mb-2 text-gray-500"> The recent Quota movement has resulted in numerous injuries and significant hardship for many individuals. Your support is crucial in providing medical assistance, rehabilitation, and necessary supplies to those affected. By contributing, you help ensure that injured individuals receive the care and support they need during this challenging time. Every donation plays a vital role in alleviating their suffering and aiding in their recovery. Please consider making a donation to support these brave individuals in their time of need.</p>
+
+                        <input id="quota-input-amount" class="w-full border border-gray-200 rounded-lg px-4 py-3 md:px-6 md:py-4" type="text" required placeholder="Write Donation Amount">        
+                        <div class="card-actions mt-2">
+                            <button id="btn-click-quota" class="btn rounded-lg border-none w-full py-6 md:py-8 font-bold bg-[#cbff86] text-black text-md md:text-xl">Donate Now</button>
+                            <!-- modal start here -->
+                            <dialog id="my_modal_4" class="modal">
+                                <div class="modal-box">
+                                    <h3 class="text-4xl font-bold text-center">Congrates!</h3>
+                                    <div class="">
+                                        <img class="mx-auto mt-2" src="assets/coin.png" alt="">
+                                        <p class="py-4 text-center">You Have Donated for Humankind </p>
+                                        <h4 class="text-xl font-bold text-center">Successfully</h4>
+                                    </div>
+                                    <div class="modal-action mx-auto flex justify-center">
+                                        <form method="dialog">
+                                            <!-- if there is a button, it will close the modal -->
+                                            <button class="btn border-none bg-gray-200">Close Confirmation</button>
+                                        </form>
+                                    </div>
+                                </div>
+                            </dialog>
+                            <!-- modal end here -->
+                        </div>
+                    </div>
+                </div>
+                <!-- Aid for Injured in the Quota Movement card end -->
+            </div>
+        
+        </div>
+
+    </main>
+    <!-- main section end here -->
+     
+    <!-- history section start here -->
+    <section id="history-section" class="px-6 md:px-16 lg:px-40 py-8 hidden flex-grow">
+        <div id="history-card">
+
+        </div>
+         <!-- This container will hold many donation cards dynamically -->
+    </section>
+
+    <!-- history section end here -->
+
+    <!-- footer section start here -->
+    <footer class="bg-[#F9F7F3] mt-8 py-10 md:mt-12 md:py-14">
+
+    </footer>
+     <!-- footer section start here -->
+
+    <!-- script js connection-->
+    <script src="js/utilities.js"></script>
+    <script src="js/main.js"></script>
+    
+    <!-- script blog btn connection-->
+    <script>
+        // blog button click
+        document.getElementById('btn-blog').addEventListener('click', function(){
+        window.location.href = '/blog.html';
+        });
+
+    </script>
+</body>
+</html>
